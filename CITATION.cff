@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the associated article and the archived release once their persistent identifiers are available."
+title: "ERIS reproducibility materials"
+type: software
+authors:
+  - family-names: Kiratsoudis
+    given-names: Sideris
+    orcid: "https://orcid.org/0009-0006-0584-2751"
+  - family-names: Tsiantos
+    given-names: Vassilis
+    orcid: "https://orcid.org/0000-0001-6317-4284"
+  - family-names: Spyropoulos
+    given-names: Alexandros Z.
+    orcid: "https://orcid.org/0000-0002-5056-1952"
+version: "1.0.2-editorial-v4"
