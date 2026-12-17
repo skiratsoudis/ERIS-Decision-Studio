@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "Please cite the associated article and the archived release once their persistent identifiers are available."
-title: "ERIS reproducibility materials"
+message: "Please cite this software and the associated article when using these research materials."
+title: "ERIS Decision Studio: Scientific Software and Reproducibility Materials"
 type: software
 authors:
   - family-names: Kiratsoudis
@@ -12,4 +12,6 @@ authors:
   - family-names: Spyropoulos
     given-names: Alexandros Z.
     orcid: "https://orcid.org/0000-0002-5056-1952"
-version: "1.0.2-editorial-v4"
+version: "1.0.2"
+repository-code: "https://github.com/skiratsoudis/ERIS-Decision-Studio"
+license: MIT
