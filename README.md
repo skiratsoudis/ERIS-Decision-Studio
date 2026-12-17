@@ -2,7 +2,7 @@
 
 **Entropy-Regularized Island Sustainment (ERIS)**
 
-![Version](https://img.shields.io/badge/version-1.0.2-blue) ![Language](https://img.shields.io/badge/language-R-276DC3) ![Interface](https://img.shields.io/badge/interface-Shiny-447099) ![License](https://img.shields.io/badge/license-MIT-green)
+![Version](https://img.shields.io/badge/version-1.0.2-blue) ![Language](https://img.shields.io/badge/language-R-276DC3) ![Interface](https://img.shields.io/badge/interface-Shiny-447099) ![License](https://img.shields.io/badge/license-MIT-green) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25311224.svg)](https://doi.org/10.5281/zenodo.25311224)
 
 ## 1. Overview
 
@@ -144,21 +144,21 @@ The authors listed in the repository citation metadata are:
 | Vassilis Tsiantos | [0000-0001-6317-4284](https://orcid.org/0000-0001-6317-4284) |
 | Alexandros Z. Spyropoulos | [0000-0002-5056-1952](https://orcid.org/0000-0002-5056-1952) |
 
-**Suggested software citation (provisional):**
+**Suggested repository citation:**
 
-Kiratsoudis, S., Tsiantos, V., & Spyropoulos, A. Z. (2026). *ERIS Decision Studio* (Version 1.0.2) [Computer software and reproducibility materials]. GitHub. https://github.com/skiratsoudis/ERIS-Decision-Studio
+Kiratsoudis, S., Tsiantos, V., & Spyropoulos, A. Z. (2026). *ERIS Decision Studio: Scientific Software and Reproducibility Materials* [Computer software and reproducibility materials]. Zenodo. https://doi.org/10.5281/zenodo.25311224
 
 Machine-readable citation information is provided in [CITATION.cff](CITATION.cff).
 
 ### Persistent identifiers
 
-| Record | Availability |
+| Record | Identifier or link |
 | --- | --- |
 | Source repository | [GitHub](https://github.com/skiratsoudis/ERIS-Decision-Studio) |
-| Archived version-specific DOI | Pending Zenodo deposit |
+| Zenodo archive DOI | [10.5281/zenodo.25311224](https://doi.org/10.5281/zenodo.25311224) |
 | Associated manuscript DOI | Not yet recorded |
 
-Once the archival release is published, the version-specific Zenodo DOI should be used when citing the precise computational research package. The associated article should also be cited when its bibliographic details become available.
+The Zenodo archive provides a persistent reference to the research materials. For citations referring specifically to version 1.0.2, use the DOI listed for that individual release on Zenodo. The associated article should also be cited when its bibliographic details become available.
 
 ## 9. License and use
 
