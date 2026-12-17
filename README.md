@@ -12,7 +12,7 @@ ERIS Decision Studio is an R-based scientific research application accompanying 
 
 This repository provides the computational implementation, synthetic research dataset, recorded numerical results, and publication figures associated with the manuscript. Its purpose is to support transparent reporting, independent scientific scrutiny, and reproducibility of the reported synthetic case study.
 
-The application implements the mathematical formulation presented in Section 3 of the manuscript (Equations 1–36) through an interactive R Shiny interface. The repository distinguishes the computational implementation, the recorded results, and the independent presentation of those results.
+The ERIS Decision Studio provides a computational implementation of the finite synthetic case study presented in the accompanying manuscript, subject to the implementation assumptions and methodological limitations explicitly documented therein.
 
 **Research scope:** The materials concern a synthetic academic instance. They do not establish validation against real-world observations or suitability for operational use.
 
